@@ -218,7 +218,7 @@ Total amount of records: 58213
 | :---: | :---: | :----: | :---: | :------: | :-------------: | :-------------------: |
 |  id   |  PK   |   x    |       |          |        -        |                       |
 |  url  |       |        |       |          |   license.url   |                       |
-| name  |       |        |   x   |          | license.license | Missing in some cases |
+| name  |       |        |   x   |    x      | license.license | Missing in some cases |
 
 ### copyright 
 |   Field    |  Key  | Unique | Blank | Nullable |    Source field     |         Notes         |
