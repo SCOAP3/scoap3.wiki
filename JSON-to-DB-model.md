@@ -246,7 +246,7 @@ Total amount of records: 58213
 | :------------------------------: | :---: | :----: | :---: | :------: | :------------------: | :--------------------------------------: |
 |                id                |  PK   |   x    |       |          |          -           |                                          |
 |            article_id            |  FK   |        |       |          |          -           |                                          |
-|               name               |       |        |   x   |          | collaborations.value |          Missing in some cases           |
+|               name               |       |        |   x   |     x     | collaborations.value |          Missing in some cases           |
 | experimental_collaboration_order |       |        |       |          |          -           | Maybe use order in collaborations field? |
 
 
