@@ -113,10 +113,10 @@ Total amount of records: 58213
 | publication_date  |       |        |   x   |    x     |                    |                                               |
 | first_online_date |       |        |   x   |    x     |                    |                                               |
 |       title       |       |        |       |          |  titles[0].title   |                                               |
-|     subtitle      |       |        |   x   |    x     | titles[0].subtitle |             Missing in some cases             |
-|     abstract      |       |        |   x   |    x     | abstracts[0].value |             Missing in some cases             |
+|     subtitle      |       |        |   x   |         | titles[0].subtitle |             Missing in some cases             |
+|     abstract      |       |        |   x   |         | abstracts[0].value |             Missing in some cases             |
 | related_licenses  |       |        |       |          |         -          |                  License IDs                  |
-| related_materials |       |        |   x   |    x     |         -          |             related_material IDs              |
+| related_materials |       |        |   x   |         |         -          |             related_material IDs              |
 |    created_at     |       |        |       |          |      _created      | May need changed because its auto set usually |
 |    updated_at     |       |        |       |          |      _updated      | May need changed because its auto set usually |
 
@@ -149,8 +149,8 @@ Total amount of records: 58213
 | :----------: | :---: | :----: | :---: | :------: | :-----------------: | :-------------------------------: |
 |      id      |  PK   |   x    |       |          |          -          |                                   |
 |  article_id  |  FK   |        |       |          |          -          |                                   |
-|  first_name  |       |        |   x   |    x     | authors.given_names |       Missing in some cases       |
-|  last_name   |       |        |   x   |    x     |   authors.surname   |       Missing in some cases       |
+|  first_name  |       |        |   x   |         | authors.given_names |       Missing in some cases       |
+|  last_name   |       |        |   x   |         |   authors.surname   |       Missing in some cases       |
 |    email     |       |        |   x   |    x     |    authors.email    |       Missing in some cases       |
 | author_order |       |        |       |          |          -          | Maybe use order in authors field? |
 
@@ -174,7 +174,7 @@ Total amount of records: 58213
 |  author_id   |  FK   |        |       |          |                 -                 |                       |
 |  country_id  |  FK   |        |       |          |                 -                 |                       |
 |    value     |       |        |       |          |    authors.affiliations.value     |                       |
-| organization |       |        |   x   |    x     | authors.affiliations.organization | Missing in some cases |
+| organization |       |        |   x   |         | authors.affiliations.organization | Missing in some cases |
 
 
 ### Enum institution_identifier_type
@@ -202,12 +202,12 @@ Total amount of records: 58213
 | :----------------: | :---: | :----: | :---: | :------: | :-----------------------------: | :-------------------: |
 |         id         |  PK   |   x    |       |          |                -                |                       |
 |     article_id     |  FK   |        |       |          |                -                |                       |
-|   journal_volume   |       |        |   x   |    x     | publication_info.journal_volume | Missing in some cases |
+|   journal_volume   |       |        |   x   |         | publication_info.journal_volume | Missing in some cases |
 |   journal_title    |       |        |       |          | publication_info.journal_title  |                       |
-|   journal_issue    |       |        |   x   |    x     | publication_info.journal_issue  | Missing in some cases |
+|   journal_issue    |       |        |   x   |         | publication_info.journal_issue  | Missing in some cases |
 |     page_start     |       |        |   x   |    x     |   publication_info.page_start   | Missing in some cases |
 |      page_end      |       |        |   x   |    x     |    publication_info.page_end    | Missing in some cases |
-|       artid        |       |        |   x   |    x     |     publication_info.artid      | Missing in some cases |
+|       artid        |       |        |   x   |         |     publication_info.artid      | Missing in some cases |
 |    volume_year     |       |        |       |          |      publication_info.year      |                       |
 | journal_issue_date |       |        |       |          |                                 |                       |
 |    publisher_id    |  FK   |        |       |          |                -                |                       |
@@ -218,15 +218,15 @@ Total amount of records: 58213
 | :---: | :---: | :----: | :---: | :------: | :-------------: | :-------------------: |
 |  id   |  PK   |   x    |       |          |        -        |                       |
 |  url  |       |        |       |          |   license.url   |                       |
-| name  |       |        |   x   |    x      | license.license | Missing in some cases |
+| name  |       |        |   x   |          | license.license | Missing in some cases |
 
 ### copyright 
 |   Field    |  Key  | Unique | Blank | Nullable |    Source field     |         Notes         |
 | :--------: | :---: | :----: | :---: | :------: | :-----------------: | :-------------------: |
 |     id     |  PK   |   x    |       |          |          -          |                       |
 | article_id |  FK   |        |       |          |          -          |                       |
-| statement  |       |        |   x   |    x     | copyright.statement | Missing in some cases |
-|   holder   |       |        |   x   |    x     |  copyright.holder   | Missing in some cases |
+| statement  |       |        |   x   |         | copyright.statement | Missing in some cases |
+|   holder   |       |        |   x   |         |  copyright.holder   | Missing in some cases |
 |    year    |       |        |   x   |    x     |   copyright.year    | Missing in some cases |
 
 ### Enum arxiv_category_type --> arxiv_eprints.categories
@@ -246,7 +246,7 @@ Total amount of records: 58213
 | :------------------------------: | :---: | :----: | :---: | :------: | :------------------: | :--------------------------------------: |
 |                id                |  PK   |   x    |       |          |          -           |                                          |
 |            article_id            |  FK   |        |       |          |          -           |                                          |
-|               name               |       |        |   x   |     x     | collaborations.value |          Missing in some cases           |
+|               name               |       |        |   x   |          | collaborations.value |          Missing in some cases           |
 | experimental_collaboration_order |       |        |       |          |          -           | Maybe use order in collaborations field? |
 
 
