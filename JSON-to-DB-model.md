@@ -173,7 +173,7 @@ Total amount of records: 58213
 |      id      |  PK   |   x    |       |          |                 -                 |                       |
 |  author_id   |  FK   |        |       |          |                 -                 |                       |
 |  country_id  |  FK   |        |       |          |                 -                 |                       |
-|    value     |       |        |       |          |    authors.affiliations.value     |                       |
+|    value     |       |        |   x    |          |    authors.affiliations.value     | Missing in some cases |
 | organization |       |        |   x   |         | authors.affiliations.organization | Missing in some cases |
 
 
