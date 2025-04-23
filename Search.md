@@ -23,12 +23,6 @@ It is possible to use a query string along with the facets. This will result in 
 
 Note: only articles that have affiliation with all selected countries will be displayed. The list of available countries (visible in facets) always depends on the current results, so if there is no article associated with a country that country won't be displayed in the filter.
 
-### Search by author
-Enter the desired author as a query using `author` field: `author:"John Doe"`.
-
-### Search by author affiliation
-Enter the desired affiliation as a query using `affiliation` field: `affiliation:"University of Oklahoma"`.
-
 ### Search by DOI
 Enter the desired DOI as a query using `doi` field: `doi:"10.1016/j.physletb.2018.01.002"`.
 
@@ -68,12 +62,9 @@ Example - articles that are NOT affiliated hungary **or** affiliated with China:
 
 ## Usable fields
 * `journal`: contains the journal in which the article was published.
-* `author`: contains all the full names of the authors.
 * `country`: contains all the countries from the affiliations.
-* `affiliation`: contains all the affiliations from the authors. Note that the affiliations are as they were sent by the publishers, so the same institute can have different representations.
-* `control_number`: contains the internal identifier assigned to the record (former recid).
-* `record_creation_date`: contains the date when the record was (first) added to the SCOAP3 repository.
+* `id`: contains the internal identifier assigned to the record (former recid).
 * `title`: contains the titles of the article.
 * `doi`: contains the dois of the article.
-* `date`: contains the date of publication.
+* `publication_year`: contains the year of publication.
 
