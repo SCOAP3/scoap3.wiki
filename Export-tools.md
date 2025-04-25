@@ -1,7 +1,7 @@
 # Export tools
 
 The SCOAP3 repository provides self-service features to export files containing articles and authors with affiliations for a given time period and a given country.
-These tools are accessible after login on the following page: [https://repo.scoap3.org/admin/tools/(https://repo.scoap3.org/admin/tools/).
+These tools are accessible after login on the following page: [https://repo.scoap3.org/admin/tools/](https://repo.scoap3.org/admin/tools/).
 
 The results for each request can be downloaded as .csv file, which is importable to Excel.
 
