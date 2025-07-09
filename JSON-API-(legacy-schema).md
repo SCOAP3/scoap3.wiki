@@ -114,6 +114,11 @@ Most of the JSON fields are self explanatory but the summary can be found below.
 </td>
   </tr>
 <tr>
+<td><b>created</b></td>
+    <td>date and time when this record was initially created<br>
+</td>
+</tr>
+<tr>
     <td><b>dois</b></td>
     <td>list of DOIs assigned to this article</td>
 </tr>
@@ -160,6 +165,11 @@ Most of the JSON fields are self explanatory but the summary can be found below.
 <i>source</i> - source of the title<br>
 <i>subtitle</i><br>
 <i>title</i><br>
+</td>
+</tr>
+<tr>
+<td><b>updated</b></td>
+    <td>date and time when this record was last altered<br>
 </td>
 </tr>
 <td><b>_files</b></td>
