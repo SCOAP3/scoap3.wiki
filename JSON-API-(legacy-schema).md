@@ -37,6 +37,7 @@ The `search` parameter contains a query search pattern. Pattern can be a **singl
 * [ATLAS OR CMS](https://repo.scoap3.org/api/records/?format=json&search=ATLAS%20OR%20CMS)
 * [authors.last_name:Stoica](https://repo.scoap3.org/api/records/?format=json&search=authors.last_name:Stoica)
 * ["10.1155/2018/4130417"](https://repo.scoap3.org/api/records/?format=json&search=%2210.1155%2F2018%2F4130417%22)
+* [publication_year 2025 (range)](https://repo.scoap3.org/api/records?publication_year__gte=2025-01-01&publication_year__lte=2025-12-31)
 
 # Metadata
 ## Example record
